@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T14:18:48.152826Z",
+  "generated_at": "2026-11-29T23:11:05.385764Z",
   "window_hours": 24,
-  "total_items": 7,
+  "total_items": 8,
   "items": [
     {
       "story_id": "story_9ccf4ba10543",
@@ -52,21 +52,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
+      "score": 0.7371,
+      "importance": 0.7371,
+      "importance_score": 0.7371,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9438,
+        "recency": 0.8303,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-29T10:18:37Z",
       "latest_at": "2026-11-29T10:18:37Z",
@@ -86,7 +85,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
+        "scored_at": "2026-11-29T23:25:07.081169Z"
       }
     },
     {
@@ -138,21 +137,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7574,
-      "importance": 0.7574,
-      "importance_score": 0.7574,
+      "score": 0.737,
+      "importance": 0.737,
+      "importance_score": 0.737,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9436,
+        "recency": 0.8301,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-29T10:17:28Z",
       "latest_at": "2026-11-29T10:17:28Z",
@@ -172,129 +170,11 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
+        "scored_at": "2026-11-29T23:25:07.081169Z"
       }
     },
     {
-      "story_id": "story_4e2d560f3880",
-      "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-      "url": "https://www.producthunt.com/products/contentin",
-      "primary_url": "https://www.producthunt.com/products/contentin",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
-          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
-          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T14:21:03Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
-          "title": "ContentIn for Agents",
-          "title_zh": null,
-          "title_en": "ContentIn for Agents",
-          "title_original": "ContentIn for Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:22:22.239000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
-          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
-          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T14:21:03Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
-          "title": "ContentIn for Agents",
-          "title_zh": null,
-          "title_en": "ContentIn for Agents",
-          "title_original": "ContentIn for Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:22:22.239000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T14:21:03Z",
-      "latest_at": "2026-11-29T14:22:22.239000Z",
-      "primary_item": {
-        "id": "776edb25c9f0097dedc96debee20db304e8950b0",
-        "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-        "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
-        "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-        "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-        "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/contentin",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
-      }
-    },
-    {
-      "story_id": "story_b18ee601d5c7",
+      "story_id": "story_ee6aebb2957f",
       "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
       "url": "https://www.producthunt.com/products/voice-cursor",
       "primary_url": "https://www.producthunt.com/products/voice-cursor",
@@ -314,7 +194,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T14:21:14Z",
+          "updated_at": "2026-11-29T23:13:01Z",
           "recency_basis": "updated_at"
         },
         {
@@ -353,7 +233,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T14:21:14Z",
+          "updated_at": "2026-11-29T23:13:01Z",
           "recency_basis": "updated_at"
         },
         {
@@ -390,8 +270,8 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-29T14:21:14Z",
-      "latest_at": "2026-11-29T14:22:22.239000Z",
+      "earliest_at": "2026-11-29T14:22:22.239000Z",
+      "latest_at": "2026-11-29T23:13:01Z",
       "primary_item": {
         "id": "fde32b066eedc0bb35f1001fe2033871587d6da4",
         "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
@@ -408,7 +288,361 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
+        "scored_at": "2026-11-29T23:25:07.081169Z"
+      }
+    },
+    {
+      "story_id": "story_7cef53f81f93",
+      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "primary_url": "https://www.producthunt.com/products/munito-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T22:23:22Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:22:22.239000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T22:23:22Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:22:22.239000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5921,
+      "importance": 0.5921,
+      "importance_score": 0.5921,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9886,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T14:22:22.239000Z",
+      "latest_at": "2026-11-29T22:23:22Z",
+      "primary_item": {
+        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+        "title_en": "Munito AI — EU inference API for open models, private by default",
+        "title_original": "Munito AI — EU inference API for open models, private by default",
+        "summary": "EU inference API for open models, private by default",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/munito-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:25:07.081169Z"
+      }
+    },
+    {
+      "story_id": "story_51a6b0e3a12f",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5422,
+      "importance": 0.5422,
+      "importance_score": 0.5422,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9797,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T21:46:02Z",
+      "latest_at": "2026-11-29T21:46:02Z",
+      "primary_item": {
+        "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_zh": null,
+        "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:25:07.081169Z"
+      }
+    },
+    {
+      "story_id": "story_4ef7655d7941",
+      "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+      "url": "https://www.producthunt.com/products/contentin",
+      "primary_url": "https://www.producthunt.com/products/contentin",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
+          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
+          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-14T10:37:22Z",
+          "updated_at": "2026-11-29T22:12:32Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
+          "title": "ContentIn for Agents",
+          "title_zh": null,
+          "title_en": "ContentIn for Agents",
+          "title_original": "ContentIn for Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:22:22.239000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
+          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
+          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-14T10:37:22Z",
+          "updated_at": "2026-11-29T22:12:32Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
+          "title": "ContentIn for Agents",
+          "title_zh": null,
+          "title_en": "ContentIn for Agents",
+          "title_original": "ContentIn for Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:22:22.239000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5917,
+      "importance": 0.5917,
+      "importance_score": 0.5917,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.986,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T14:22:22.239000Z",
+      "latest_at": "2026-11-29T22:12:32Z",
+      "primary_item": {
+        "id": "776edb25c9f0097dedc96debee20db304e8950b0",
+        "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+        "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
+        "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+        "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+        "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/contentin",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:25:07.081169Z"
       }
     },
     {
@@ -493,15 +727,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.545,
-      "importance": 0.545,
-      "importance_score": 0.545,
+      "score": 0.5235,
+      "importance": 0.5235,
+      "importance_score": 0.5235,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9958,
+        "recency": 0.876,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -526,125 +760,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
-      }
-    },
-    {
-      "story_id": "story_6d321428e126",
-      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-      "url": "https://www.producthunt.com/products/munito-ai",
-      "primary_url": "https://www.producthunt.com/products/munito-ai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T13:14:55Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:22:22.239000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T13:14:55Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:22:22.239000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5915,
-      "importance": 0.5915,
-      "importance_score": 0.5915,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9847,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T13:14:55Z",
-      "latest_at": "2026-11-29T14:22:22.239000Z",
-      "primary_item": {
-        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-        "title_en": "Munito AI — EU inference API for open models, private by default",
-        "title_original": "Munito AI — EU inference API for open models, private by default",
-        "summary": "EU inference API for open models, private by default",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/munito-ai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
+        "scored_at": "2026-11-29T23:25:07.081169Z"
       }
     },
     {
@@ -729,15 +845,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5443,
-      "importance": 0.5443,
-      "importance_score": 0.5443,
+      "score": 0.5228,
+      "importance": 0.5228,
+      "importance_score": 0.5228,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9914,
+        "recency": 0.8722,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -762,7 +878,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:22:43.574744Z"
+        "scored_at": "2026-11-29T23:25:07.081169Z"
       }
     }
   ]

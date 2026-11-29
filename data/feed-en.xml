@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 14:18:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 23:11:05 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界</title>
@@ -24,20 +24,36 @@
 <pubDate>Sun, 29 Nov 2026 10:17:28 +0000</pubDate>
 </item>
 <item>
-<title>ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free</title>
-<link>https://www.producthunt.com/products/contentin</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/contentin</guid>
-<description>Schedule LinkedIn posts from Claude or ChatGPT, free (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 29 Nov 2026 14:22:22 +0000</pubDate>
-</item>
-<item>
 <title>Voice Cursor — Speak to your computer. It handles the rest</title>
 <link>https://www.producthunt.com/products/voice-cursor</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/voice-cursor</guid>
 <description>Speak to your computer. It handles the rest (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 29 Nov 2026 14:22:22 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:13:01 +0000</pubDate>
+</item>
+<item>
+<title>Munito AI — EU inference API for open models, private by default</title>
+<link>https://www.producthunt.com/products/munito-ai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/munito-ai</guid>
+<description>EU inference API for open models, private by default (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 29 Nov 2026 22:23:22 +0000</pubDate>
+</item>
+<item>
+<title>MIT cryptography workshop had a panel on "Understanding the Anthropic results"</title>
+<link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+<guid isPermaLink="true">https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</guid>
+<description>MIT cryptography workshop had a panel on "Understanding the Anthropic results"</description>
+<category>Worth watching</category>
+<pubDate>Sun, 29 Nov 2026 21:46:02 +0000</pubDate>
+</item>
+<item>
+<title>ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free</title>
+<link>https://www.producthunt.com/products/contentin</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/contentin</guid>
+<description>Schedule LinkedIn posts from Claude or ChatGPT, free (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 29 Nov 2026 22:12:32 +0000</pubDate>
 </item>
 <item>
 <title>Google account banned due to Gemini usage</title>
@@ -46,14 +62,6 @@
 <description>Google account banned due to Gemini usage</description>
 <category>Worth watching</category>
 <pubDate>Sun, 29 Nov 2026 14:01:07 +0000</pubDate>
-</item>
-<item>
-<title>Munito AI — EU inference API for open models, private by default</title>
-<link>https://www.producthunt.com/products/munito-ai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/munito-ai</guid>
-<description>EU inference API for open models, private by default (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 29 Nov 2026 14:22:22 +0000</pubDate>
 </item>
 <item>
 <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
