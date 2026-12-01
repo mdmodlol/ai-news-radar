@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:46:14.328558Z",
+  "generated_at": "2026-12-01T11:54:30.322092Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8369,
-      "importance": 0.8369,
-      "importance_score": 0.8369,
+      "score": 0.8278,
+      "importance": 0.8278,
+      "importance_score": 0.8278,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8716,
+        "recency": 0.821,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8265,
-      "importance": 0.8265,
-      "importance_score": 0.8265,
+      "score": 0.8176,
+      "importance": 0.8176,
+      "importance_score": 0.8176,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8585,
+        "recency": 0.8087,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8185,
-      "importance": 0.8185,
-      "importance_score": 0.8185,
+      "score": 0.81,
+      "importance": 0.81,
+      "importance_score": 0.81,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8138,
+        "recency": 0.7666,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8094,
-      "importance": 0.8094,
-      "importance_score": 0.8094,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8079,
+        "recency": 0.7611,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,94 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
-      }
-    },
-    {
-      "story_id": "story_abf7f7725ff2",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "primary_url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "title_zh": null,
-          "title_en": "Netomi unlocks the agentic web for the enterprise",
-          "title_original": "Netomi unlocks the agentic web for the enterprise",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "title_zh": null,
-          "title_en": "Netomi unlocks the agentic web for the enterprise",
-          "title_original": "Netomi unlocks the agentic web for the enterprise",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7997,
-      "importance": 0.7997,
-      "importance_score": 0.7997,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7095,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T08:00:00Z",
-      "latest_at": "2026-11-30T08:00:00Z",
-      "primary_item": {
-        "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "title_zh": null,
-        "title_en": "Netomi unlocks the agentic web for the enterprise",
-        "title_original": "Netomi unlocks the agentic web for the enterprise",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -487,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.8194,
+      "importance": 0.8194,
+      "importance_score": 0.8194,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7868,
+        "recency": 0.7412,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -574,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8239,
-      "importance": 0.8239,
-      "importance_score": 0.8239,
+      "score": 0.8151,
+      "importance": 0.8151,
+      "importance_score": 0.8151,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8437,
+        "recency": 0.7947,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +522,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
+      }
+    },
+    {
+      "story_id": "story_936f25d7bc83",
+      "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+      "url": "https://www.aibase.com/news/32637",
+      "primary_url": "https://www.aibase.com/news/32637",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
+          "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_en": null,
+          "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32637",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T11:54:30.322092Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
+          "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_en": null,
+          "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32637",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T11:54:30.322092Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T11:54:30.322092Z",
+      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "primary_item": {
+        "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
+        "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+        "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+        "title_en": null,
+        "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32637",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -661,15 +660,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8053,
-      "importance": 0.8053,
-      "importance_score": 0.8053,
+      "score": 0.7971,
+      "importance": 0.7971,
+      "importance_score": 0.7971,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7849,
+        "recency": 0.7394,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,93 +695,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
-      }
-    },
-    {
-      "story_id": "story_640620246409",
-      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-      "url": "https://www.aibase.com/news/32629",
-      "primary_url": "https://www.aibase.com/news/32629",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_en": null,
-          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32629",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_en": null,
-          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32629",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
-      "primary_item": {
-        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-        "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-        "title_en": null,
-        "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32629",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -834,15 +747,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.824,
-      "importance": 0.824,
-      "importance_score": 0.824,
+      "score": 0.8156,
+      "importance": 0.8156,
+      "importance_score": 0.8156,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7997,
+        "recency": 0.7533,
         "story_heat": 0.0
       },
       "category": "official",
@@ -869,7 +782,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -921,15 +834,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.8227,
-      "importance_score": 0.8227,
+      "score": 0.8135,
+      "importance": 0.8135,
+      "importance_score": 0.8135,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8819,
+        "recency": 0.8307,
         "story_heat": 0.0
       },
       "category": "official",
@@ -956,30 +869,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
-      "story_id": "story_da5cd48ac31c",
-      "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-      "url": "https://www.aibase.com/news/32628",
-      "primary_url": "https://www.aibase.com/news/32628",
+      "story_id": "story_33b4eb7b4caf",
+      "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+      "url": "https://www.aibase.com/news/32636",
+      "primary_url": "https://www.aibase.com/news/32636",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
+          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
           "title_en": null,
-          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32628",
+          "url": "https://www.aibase.com/news/32636",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -990,18 +903,18 @@
       ],
       "items": [
         {
-          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
+          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
           "title_en": null,
-          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32628",
+          "url": "https://www.aibase.com/news/32636",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1024,17 +937,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-01T11:54:30.322092Z",
+      "latest_at": "2026-12-01T11:54:30.322092Z",
       "primary_item": {
-        "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-        "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-        "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
+        "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+        "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
         "title_en": null,
-        "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32628",
+        "url": "https://www.aibase.com/news/32636",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1042,7 +955,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -1094,15 +1007,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8191,
-      "importance": 0.8191,
-      "importance_score": 0.8191,
+      "score": 0.8111,
+      "importance": 0.8111,
+      "importance_score": 0.8111,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.773,
+        "recency": 0.7281,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1129,7 +1042,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -1181,15 +1094,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8152,
-      "importance": 0.8152,
-      "importance_score": 0.8152,
+      "score": 0.8064,
+      "importance": 0.8064,
+      "importance_score": 0.8064,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.84,
+        "recency": 0.7913,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1216,30 +1129,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
-      "story_id": "story_f56db9d6cec3",
-      "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
-      "url": "https://www.aibase.com/news/32622",
-      "primary_url": "https://www.aibase.com/news/32622",
+      "story_id": "story_f59a20d63bf5",
+      "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+      "url": "https://www.aibase.com/news/32640",
+      "primary_url": "https://www.aibase.com/news/32640",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
-          "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
-          "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "id": "3f6412a08be41695e142275ad8f66d091774e453",
+          "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
           "title_en": null,
-          "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32622",
+          "url": "https://www.aibase.com/news/32640",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1250,18 +1163,18 @@
       ],
       "items": [
         {
-          "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
-          "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
-          "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "id": "3f6412a08be41695e142275ad8f66d091774e453",
+          "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
           "title_en": null,
-          "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32622",
+          "url": "https://www.aibase.com/news/32640",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1284,17 +1197,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-01T11:54:30.322092Z",
+      "latest_at": "2026-12-01T11:54:30.322092Z",
       "primary_item": {
-        "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
-        "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
-        "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+        "id": "3f6412a08be41695e142275ad8f66d091774e453",
+        "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+        "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
         "title_en": null,
-        "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+        "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32622",
+        "url": "https://www.aibase.com/news/32640",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1302,94 +1215,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
-      }
-    },
-    {
-      "story_id": "story_f0f85906bbba",
-      "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "primary_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "title_zh": "仙境中的边缘人工智能",
-          "title_en": "Edge AI in wonderland",
-          "title_original": "Edge AI in wonderland",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "title_zh": "仙境中的边缘人工智能",
-          "title_en": "Edge AI in wonderland",
-          "title_original": "Edge AI in wonderland",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8139,
-      "importance": 0.8139,
-      "importance_score": 0.8139,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7438,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:16:32Z",
-      "latest_at": "2026-11-30T11:16:32Z",
-      "primary_item": {
-        "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-        "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-        "title_zh": "仙境中的边缘人工智能",
-        "title_en": "Edge AI in wonderland",
-        "title_original": "Edge AI in wonderland",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -1441,15 +1267,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8107,
-      "importance": 0.8107,
-      "importance_score": 0.8107,
+      "score": 0.8022,
+      "importance": 0.8022,
+      "importance_score": 0.8022,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8151,
+        "recency": 0.7678,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1476,30 +1302,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
-      "story_id": "story_b1fa408571a3",
-      "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
-      "url": "https://www.aibase.com/news/32619",
-      "primary_url": "https://www.aibase.com/news/32619",
+      "story_id": "story_0a1823092115",
+      "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+      "url": "https://www.aibase.com/news/32638",
+      "primary_url": "https://www.aibase.com/news/32638",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
-          "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
-          "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
+          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
           "title_en": null,
-          "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32619",
+          "url": "https://www.aibase.com/news/32638",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1510,18 +1336,18 @@
       ],
       "items": [
         {
-          "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
-          "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
-          "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
+          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
           "title_en": null,
-          "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32619",
+          "url": "https://www.aibase.com/news/32638",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1544,17 +1370,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-01T11:54:30.322092Z",
+      "latest_at": "2026-12-01T11:54:30.322092Z",
       "primary_item": {
-        "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
-        "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
-        "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+        "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
+        "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+        "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
         "title_en": null,
-        "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+        "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32619",
+        "url": "https://www.aibase.com/news/32638",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1562,30 +1388,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
-      "story_id": "story_d6f22fd0255f",
-      "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-      "url": "https://www.aibase.com/news/32625",
-      "primary_url": "https://www.aibase.com/news/32625",
+      "story_id": "story_232cea086c81",
+      "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+      "url": "https://www.aibase.com/news/32641",
+      "primary_url": "https://www.aibase.com/news/32641",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-          "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
+          "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
           "title_en": null,
-          "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32625",
+          "url": "https://www.aibase.com/news/32641",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1596,18 +1422,18 @@
       ],
       "items": [
         {
-          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-          "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
+          "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
           "title_en": null,
-          "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32625",
+          "url": "https://www.aibase.com/news/32641",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-01T11:54:30.322092Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1630,17 +1456,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-01T11:54:30.322092Z",
+      "latest_at": "2026-12-01T11:54:30.322092Z",
       "primary_item": {
-        "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-        "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-        "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+        "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
+        "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+        "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
         "title_en": null,
-        "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+        "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32625",
+        "url": "https://www.aibase.com/news/32641",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1648,7 +1474,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     },
     {
@@ -1733,15 +1559,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6246,
-      "importance": 0.6246,
-      "importance_score": 0.6246,
+      "score": 0.6163,
+      "importance": 0.6163,
+      "importance_score": 0.6163,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.7963,
+        "recency": 0.7501,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1766,7 +1592,211 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T07:47:08.092433Z"
+        "scored_at": "2026-12-01T11:55:25.281481Z"
+      }
+    },
+    {
+      "story_id": "story_640620246409",
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "primary_url": "https://www.aibase.com/news/32629",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7572,
+      "importance": 0.7572,
+      "importance_score": 0.7572,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.942,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "primary_item": {
+        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_en": null,
+        "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32629",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T11:55:25.281481Z"
+      }
+    },
+    {
+      "story_id": "story_0d97778fcfae",
+      "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "primary_url": "https://www.producthunt.com/products/fere-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
+          "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
+          "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/fere-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-25T23:29:23Z",
+          "updated_at": "2026-12-01T07:44:07Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f8724b4b22d4d22949e0c61b8acff3592380e4f0",
+          "title": "Fere AI 2.0",
+          "title_zh": null,
+          "title_en": "Fere AI 2.0",
+          "title_original": "Fere AI 2.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/fere-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T16:36:01.915000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
+          "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
+          "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+          "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/fere-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-25T23:29:23Z",
+          "updated_at": "2026-12-01T07:44:07Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f8724b4b22d4d22949e0c61b8acff3592380e4f0",
+          "title": "Fere AI 2.0",
+          "title_zh": null,
+          "title_en": "Fere AI 2.0",
+          "title_original": "Fere AI 2.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/fere-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T16:36:01.915000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5837,
+      "importance": 0.5837,
+      "importance_score": 0.5837,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9415,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-30T16:36:01.915000Z",
+      "latest_at": "2026-12-01T07:44:07Z",
+      "primary_item": {
+        "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
+        "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+        "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
+        "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+        "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
+        "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/fere-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T11:55:25.281481Z"
       }
     }
   ]
