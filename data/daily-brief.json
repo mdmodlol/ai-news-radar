@@ -1,8 +1,443 @@
 {
-  "generated_at": "2026-11-30T16:58:53.148457Z",
+  "generated_at": "2026-12-01T07:46:14.328558Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_8c3e721b15c9",
+      "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+          "title_en": "State of Open Source on Hugging Face: Fall 2026",
+          "title_original": "State of Open Source on Hugging Face: Fall 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T22:15:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+          "title_en": "State of Open Source on Hugging Face: Fall 2026",
+          "title_original": "State of Open Source on Hugging Face: Fall 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T22:15:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8716,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T22:15:02Z",
+      "latest_at": "2026-11-30T22:15:02Z",
+      "primary_item": {
+        "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+        "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
+        "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
+        "title_en": "State of Open Source on Hugging Face: Fall 2026",
+        "title_original": "State of Open Source on Hugging Face: Fall 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_2e1151571456",
+      "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+          "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T21:12:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+          "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T21:12:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8265,
+      "importance": 0.8265,
+      "importance_score": 0.8265,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8585,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T21:12:27Z",
+      "latest_at": "2026-11-30T21:12:27Z",
+      "primary_item": {
+        "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+        "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+        "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
+        "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+        "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_3f9b121f2322",
+      "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "primary_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:30:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:30:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8185,
+      "importance": 0.8185,
+      "importance_score": 0.8185,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8138,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T17:30:00Z",
+      "latest_at": "2026-11-30T17:30:00Z",
+      "primary_item": {
+        "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+        "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
+        "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_060f03fb825e",
+      "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "title_zh": "代理如何重塑软件工程",
+          "title_en": "How agents are reshaping software engineering",
+          "title_original": "How agents are reshaping software engineering",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+          "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+          "title_zh": "代理如何重塑软件工程",
+          "title_en": "How agents are reshaping software engineering",
+          "title_original": "How agents are reshaping software engineering",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8094,
+      "importance": 0.8094,
+      "importance_score": 0.8094,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8079,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T17:00:00Z",
+      "latest_at": "2026-11-30T17:00:00Z",
+      "primary_item": {
+        "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+        "title": "代理如何重塑软件工程 / How agents are reshaping software engineering",
+        "title_zh": "代理如何重塑软件工程",
+        "title_en": "How agents are reshaping software engineering",
+        "title_original": "How agents are reshaping software engineering",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_abf7f7725ff2",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "primary_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "title_zh": null,
+          "title_en": "Netomi unlocks the agentic web for the enterprise",
+          "title_original": "Netomi unlocks the agentic web for the enterprise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "title_zh": null,
+          "title_en": "Netomi unlocks the agentic web for the enterprise",
+          "title_original": "Netomi unlocks the agentic web for the enterprise",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7997,
+      "importance": 0.7997,
+      "importance_score": 0.7997,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7095,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T08:00:00Z",
+      "latest_at": "2026-11-30T08:00:00Z",
+      "primary_item": {
+        "id": "0c89a53fcf230f6c1df6443a931e3fe53d666659",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "title_zh": null,
+        "title_en": "Netomi unlocks the agentic web for the enterprise",
+        "title_original": "Netomi unlocks the agentic web for the enterprise",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
     {
       "story_id": "story_2d2045b2a6d2",
       "title": "Granite Dodling V2：用于端到端文档转换的紧凑视觉语言模型 / Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -52,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8613,
-      "importance": 0.8613,
-      "importance_score": 0.8613,
+      "score": 0.8276,
+      "importance": 0.8276,
+      "importance_score": 0.8276,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9741,
+        "recency": 0.7868,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +522,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_169880b435d9",
+      "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "primary_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+          "title_en": "Automation and more in GitHub Copilot for JetBrains",
+          "title_original": "Automation and more in GitHub Copilot for JetBrains",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:59:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+          "title_en": "Automation and more in GitHub Copilot for JetBrains",
+          "title_original": "Automation and more in GitHub Copilot for JetBrains",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:59:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8239,
+      "importance": 0.8239,
+      "importance_score": 0.8239,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8437,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T19:59:59Z",
+      "latest_at": "2026-11-30T19:59:59Z",
+      "primary_item": {
+        "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+        "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
+        "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
+        "title_en": "Automation and more in GitHub Copilot for JetBrains",
+        "title_original": "Automation and more in GitHub Copilot for JetBrains",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
@@ -139,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8389,
-      "importance": 0.8389,
-      "importance_score": 0.8389,
+      "score": 0.8053,
+      "importance": 0.8053,
+      "importance_score": 0.8053,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9718,
+        "recency": 0.7849,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +696,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_640620246409",
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "primary_url": "https://www.aibase.com/news/32629",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_en": null,
+          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "primary_item": {
+        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_en": null,
+        "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32629",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
@@ -226,15 +834,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8582,
-      "importance": 0.8582,
-      "importance_score": 0.8582,
+      "score": 0.824,
+      "importance": 0.824,
+      "importance_score": 0.824,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9901,
+        "recency": 0.7997,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +869,180 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_d8bf4ce38350",
+      "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "primary_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T23:04:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T23:04:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8227,
+      "importance": 0.8227,
+      "importance_score": 0.8227,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8819,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T23:04:03Z",
+      "latest_at": "2026-11-30T23:04:03Z",
+      "primary_item": {
+        "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+        "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
+        "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_da5cd48ac31c",
+      "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+      "url": "https://www.aibase.com/news/32628",
+      "primary_url": "https://www.aibase.com/news/32628",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
+          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_en": null,
+          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32628",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
+          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_en": null,
+          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32628",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "primary_item": {
+        "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
+        "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "title_en": null,
+        "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32628",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
@@ -313,15 +1094,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8523,
-      "importance": 0.8523,
-      "importance_score": 0.8523,
+      "score": 0.8191,
+      "importance": 0.8191,
+      "importance_score": 0.8191,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.957,
+        "recency": 0.773,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +1129,180 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_0121a07132e2",
+      "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "primary_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+          "title_zh": "GitHub 代码质量启用和禁用修复",
+          "title_en": "GitHub Code Quality enablement and disablement fixes",
+          "title_original": "GitHub Code Quality enablement and disablement fixes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:41:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+          "title_zh": "GitHub 代码质量启用和禁用修复",
+          "title_en": "GitHub Code Quality enablement and disablement fixes",
+          "title_original": "GitHub Code Quality enablement and disablement fixes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:41:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8152,
+      "importance": 0.8152,
+      "importance_score": 0.8152,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.84,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T19:41:45Z",
+      "latest_at": "2026-11-30T19:41:45Z",
+      "primary_item": {
+        "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+        "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
+        "title_zh": "GitHub 代码质量启用和禁用修复",
+        "title_en": "GitHub Code Quality enablement and disablement fixes",
+        "title_original": "GitHub Code Quality enablement and disablement fixes",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_f56db9d6cec3",
+      "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+      "url": "https://www.aibase.com/news/32622",
+      "primary_url": "https://www.aibase.com/news/32622",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
+          "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_en": null,
+          "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32622",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
+          "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "title_en": null,
+          "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32622",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T07:46:14.328558Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "primary_item": {
+        "id": "5f314f53185b247cd562e6e0b6aa31413db9f38a",
+        "title": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+        "title_zh": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+        "title_en": null,
+        "title_original": "ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32622",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
@@ -400,15 +1354,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8458,
-      "importance": 0.8458,
-      "importance_score": 0.8458,
+      "score": 0.8139,
+      "importance": 0.8139,
+      "importance_score": 0.8139,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9209,
+        "recency": 0.7438,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,30 +1389,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
-      "story_id": "story_2995069bce23",
-      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-      "url": "https://www.aibase.com/news/32607",
-      "primary_url": "https://www.aibase.com/news/32607",
+      "story_id": "story_ef1ea2648f01",
+      "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "primary_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
+          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
+          "title_zh": "npm 批量批准发布暂存包",
+          "title_en": "npm batch approval releases for staged packages",
+          "title_original": "npm batch approval releases for staged packages",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:36:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
+          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
+          "title_zh": "npm 批量批准发布暂存包",
+          "title_en": "npm batch approval releases for staged packages",
+          "title_original": "npm batch approval releases for staged packages",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:36:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8107,
+      "importance": 0.8107,
+      "importance_score": 0.8107,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8151,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T17:36:51Z",
+      "latest_at": "2026-11-30T17:36:51Z",
+      "primary_item": {
+        "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
+        "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
+        "title_zh": "npm 批量批准发布暂存包",
+        "title_en": "npm batch approval releases for staged packages",
+        "title_original": "npm batch approval releases for staged packages",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-01T07:47:08.092433Z"
+      }
+    },
+    {
+      "story_id": "story_b1fa408571a3",
+      "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+      "url": "https://www.aibase.com/news/32619",
+      "primary_url": "https://www.aibase.com/news/32619",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-          "title_zh": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
+          "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
           "title_en": null,
-          "title_original": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32607",
+          "url": "https://www.aibase.com/news/32619",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
+          "published_at": "2026-12-01T07:46:14.328558Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -469,33 +1510,33 @@
       ],
       "items": [
         {
-          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-          "title_zh": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
+          "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+          "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
           "title_en": null,
-          "title_original": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32607",
+          "url": "https://www.aibase.com/news/32619",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
+          "published_at": "2026-12-01T07:46:14.328558Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9022,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -503,17 +1544,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
       "primary_item": {
-        "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-        "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-        "title_zh": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+        "id": "3972a0642b953d91c9bcf80c985f9c402f734e02",
+        "title": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
+        "title_zh": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
         "title_en": null,
-        "title_original": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+        "title_original": "Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32607",
+        "url": "https://www.aibase.com/news/32619",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -521,30 +1562,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
-      "story_id": "story_291af60f84ec",
-      "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-      "url": "https://www.aibase.com/news/32606",
-      "primary_url": "https://www.aibase.com/news/32606",
+      "story_id": "story_d6f22fd0255f",
+      "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+      "url": "https://www.aibase.com/news/32625",
+      "primary_url": "https://www.aibase.com/news/32625",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "title_zh": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
           "title_en": null,
-          "title_original": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32606",
+          "url": "https://www.aibase.com/news/32625",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
+          "published_at": "2026-12-01T07:46:14.328558Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -555,33 +1596,33 @@
       ],
       "items": [
         {
-          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "title_zh": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
           "title_en": null,
-          "title_original": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32606",
+          "url": "https://www.aibase.com/news/32625",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
+          "published_at": "2026-12-01T07:46:14.328558Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9022,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -589,17 +1630,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
+      "earliest_at": "2026-12-01T07:46:14.328558Z",
+      "latest_at": "2026-12-01T07:46:14.328558Z",
       "primary_item": {
-        "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-        "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-        "title_zh": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+        "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+        "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+        "title_zh": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
         "title_en": null,
-        "title_original": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+        "title_original": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32606",
+        "url": "https://www.aibase.com/news/32625",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -607,179 +1648,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_a9a2df4c0b3a",
-      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-      "url": "https://www.aibase.com/news/32605",
-      "primary_url": "https://www.aibase.com/news/32605",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "title_zh": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "title_en": null,
-          "title_original": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32605",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "title_zh": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "title_en": null,
-          "title_original": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32605",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-        "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-        "title_zh": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-        "title_en": null,
-        "title_original": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32605",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_8260c6d52156",
-      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-      "url": "https://www.aibase.com/news/32604",
-      "primary_url": "https://www.aibase.com/news/32604",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "title_zh": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "title_en": null,
-          "title_original": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32604",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "title_zh": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "title_en": null,
-          "title_original": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32604",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-        "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-        "title_zh": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-        "title_en": null,
-        "title_original": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32604",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     },
     {
@@ -864,15 +1733,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6587,
-      "importance": 0.6587,
-      "importance_score": 0.6587,
+      "score": 0.6246,
+      "importance": 0.6246,
+      "importance_score": 0.6246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.9859,
+        "recency": 0.7963,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -897,995 +1766,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_c04f5f98783b",
-      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-      "url": "https://www.aibase.com/news/32603",
-      "primary_url": "https://www.aibase.com/news/32603",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "title_zh": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "title_en": null,
-          "title_original": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32603",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "title_zh": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "title_en": null,
-          "title_original": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32603",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-        "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-        "title_zh": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-        "title_en": null,
-        "title_original": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32603",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_9bcd5d12c58d",
-      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-      "url": "https://www.aibase.com/news/32601",
-      "primary_url": "https://www.aibase.com/news/32601",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "title_zh": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "title_en": null,
-          "title_original": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32601",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "title_zh": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "title_en": null,
-          "title_original": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32601",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-        "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-        "title_zh": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-        "title_en": null,
-        "title_original": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32601",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_aa27e6ca80a1",
-      "title": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动 / Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-      "url": "https://www.producthunt.com/products/parallel-4",
-      "primary_url": "https://www.producthunt.com/products/parallel-4",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "3b9fc442db3bea38b9e63eb5f8622906bf342005",
-          "title": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动 / Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "title_zh": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动",
-          "title_en": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "title_original": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "summary": "Stop burning ad spend. Audit, build & run campaigns safely",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/parallel-4",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-30T02:55:07Z",
-          "updated_at": "2026-11-30T16:58:19Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fb6ec67abaa4958bcc003014ce34edf0b46bca6a",
-          "title": "Parallel AI for Google Ads",
-          "title_zh": null,
-          "title_en": "Parallel AI for Google Ads",
-          "title_original": "Parallel AI for Google Ads",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/parallel-4",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T16:36:01.915000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "3b9fc442db3bea38b9e63eb5f8622906bf342005",
-          "title": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动 / Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "title_zh": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动",
-          "title_en": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "title_original": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-          "summary": "Stop burning ad spend. Audit, build & run campaigns safely",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/parallel-4",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-30T02:55:07Z",
-          "updated_at": "2026-11-30T16:58:19Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fb6ec67abaa4958bcc003014ce34edf0b46bca6a",
-          "title": "Parallel AI for Google Ads",
-          "title_zh": null,
-          "title_en": "Parallel AI for Google Ads",
-          "title_original": "Parallel AI for Google Ads",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/parallel-4",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T16:36:01.915000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9999,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T16:36:01.915000Z",
-      "latest_at": "2026-11-30T16:58:19Z",
-      "primary_item": {
-        "id": "3b9fc442db3bea38b9e63eb5f8622906bf342005",
-        "title": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动 / Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-        "title_zh": "Google Ads 的并行 AI — 停止消耗广告支出。安全审核、构建和运行营销活动",
-        "title_en": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-        "title_original": "Parallel AI for Google Ads — Stop burning ad spend. Audit, build & run campaigns safely",
-        "summary": "Stop burning ad spend. Audit, build & run campaigns safely",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/parallel-4",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_ddb3d77e0bcf",
-      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-      "url": "https://www.aibase.com/news/32608",
-      "primary_url": "https://www.aibase.com/news/32608",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "title_zh": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "title_en": null,
-          "title_original": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32608",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "title_zh": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "title_en": null,
-          "title_original": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32608",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-        "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-        "title_zh": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-        "title_en": null,
-        "title_original": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32608",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_0d97778fcfae",
-      "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-      "url": "https://www.producthunt.com/products/fere-ai",
-      "primary_url": "https://www.producthunt.com/products/fere-ai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
-          "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
-          "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/fere-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-25T23:29:23Z",
-          "updated_at": "2026-11-30T16:57:25Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f8724b4b22d4d22949e0c61b8acff3592380e4f0",
-          "title": "Fere AI 2.0",
-          "title_zh": null,
-          "title_en": "Fere AI 2.0",
-          "title_original": "Fere AI 2.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/fere-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T16:36:01.915000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
-          "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
-          "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-          "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/fere-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-25T23:29:23Z",
-          "updated_at": "2026-11-30T16:57:25Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f8724b4b22d4d22949e0c61b8acff3592380e4f0",
-          "title": "Fere AI 2.0",
-          "title_zh": null,
-          "title_en": "Fere AI 2.0",
-          "title_original": "Fere AI 2.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/fere-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T16:36:01.915000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9996,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T16:36:01.915000Z",
-      "latest_at": "2026-11-30T16:57:25Z",
-      "primary_item": {
-        "id": "c6f04a3b60bf9146b9ead54510c56a4109ffa85a",
-        "title": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易 / Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-        "title_zh": "Fere AI 2.0 — 选择一个人工智能代理，为其提供资金，它就会为您进行 24/7 交易",
-        "title_en": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-        "title_original": "Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7",
-        "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/fere-ai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_2bfca9019d9d",
-      "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "primary_url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "82da136662e9735e7d0fab10d634eb8652aaf57a",
-          "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-          "title_zh": "Anthropic 的密码分析结果：论文标题泄露",
-          "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
-          "title_original": "Cryptanalytic result from Anthropic: paper title leaked",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-30T15:41:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0eb42ae718c5d2d73d69156ce3d0b9506b2cd481",
-          "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-          "title_zh": "Anthropic 的密码分析结果：论文标题泄露",
-          "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
-          "title_original": "Cryptanalytic result from Anthropic: paper title leaked",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50701252",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T15:41:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "82da136662e9735e7d0fab10d634eb8652aaf57a",
-          "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-          "title_zh": "Anthropic 的密码分析结果：论文标题泄露",
-          "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
-          "title_original": "Cryptanalytic result from Anthropic: paper title leaked",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-30T15:41:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0eb42ae718c5d2d73d69156ce3d0b9506b2cd481",
-          "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-          "title_zh": "Anthropic 的密码分析结果：论文标题泄露",
-          "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
-          "title_original": "Cryptanalytic result from Anthropic: paper title leaked",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50701252",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T15:41:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5425,
-      "importance": 0.5425,
-      "importance_score": 0.5425,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9816,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T15:41:36Z",
-      "latest_at": "2026-11-30T15:41:36Z",
-      "primary_item": {
-        "id": "82da136662e9735e7d0fab10d634eb8652aaf57a",
-        "title": "Anthropic 的密码分析结果：论文标题泄露 / Cryptanalytic result from Anthropic: paper title leaked",
-        "title_zh": "Anthropic 的密码分析结果：论文标题泄露",
-        "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
-        "title_original": "Cryptanalytic result from Anthropic: paper title leaked",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_8a9a1108573d",
-      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-      "url": "https://www.aibase.com/news/32612",
-      "primary_url": "https://www.aibase.com/news/32612",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_en": null,
-          "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "title_en": null,
-          "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-        "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "title_zh": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "title_en": null,
-        "title_original": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32612",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_95bbd412fda8",
-      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-      "url": "https://www.aibase.com/news/32611",
-      "primary_url": "https://www.aibase.com/news/32611",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "title_zh": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "title_en": null,
-          "title_original": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32611",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "title_zh": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "title_en": null,
-          "title_original": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32611",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-        "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-        "title_zh": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-        "title_en": null,
-        "title_original": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32611",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_35b41c01daf3",
-      "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "url": "https://weights-as-code.pages.dev",
-      "primary_url": "https://weights-as-code.pages.dev",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
-          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_zh": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-          "title_en": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_original": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://weights-as-code.pages.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-30T13:00:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "eeaaf27f18e0fb6d12d44336b5dcb40323e372fe",
-          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_zh": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-          "title_en": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_original": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50699217",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T13:00:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
-          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_zh": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-          "title_en": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_original": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://weights-as-code.pages.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-30T13:00:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "eeaaf27f18e0fb6d12d44336b5dcb40323e372fe",
-          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_zh": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-          "title_en": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "title_original": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50699217",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T13:00:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9442,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T13:00:19Z",
-      "latest_at": "2026-11-30T13:00:19Z",
-      "primary_item": {
-        "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
-        "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-        "title_zh": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-        "title_en": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-        "title_original": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://weights-as-code.pages.dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
-      }
-    },
-    {
-      "story_id": "story_5efc35359a7c",
-      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-      "url": "https://www.aibase.com/news/32599",
-      "primary_url": "https://www.aibase.com/news/32599",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "title_zh": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "title_en": null,
-          "title_original": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32599",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "title_zh": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "title_en": null,
-          "title_original": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32599",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T09:51:15.936240Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.75,
-      "importance": 0.75,
-      "importance_score": 0.75,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T09:51:15.936240Z",
-      "latest_at": "2026-11-30T09:51:15.936240Z",
-      "primary_item": {
-        "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-        "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-        "title_zh": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-        "title_en": null,
-        "title_original": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32599",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-30T16:59:48.294792Z"
+        "scored_at": "2026-12-01T07:47:08.092433Z"
       }
     }
   ]
