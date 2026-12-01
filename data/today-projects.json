@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T11:55:12.059995Z",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-01T17:25:10.045618Z",
+  "date": "2026-12-02",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-01T11:54:30.322092Z"
+      "observed_at": "2026-12-01T17:24:24.404423Z"
     },
     {
-      "id": "project_77c6af09d163",
-      "project_name": "AWS Quick Docs, Sheets & Slides",
-      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-      "summary": "Amazon's AI-native alternative to Microsoft Office",
+      "id": "project_b9fb553933ea",
+      "project_name": "RecPix",
+      "url": "https://www.producthunt.com/products/recpix",
+      "summary": "Your AI agent records and edits your product tutorials",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Amazon's AI-native alternative to Microsoft Office」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Amazon's AI-native alternative to Microsoft Office\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-01T03:08:02Z",
-      "updated_at": "2026-12-01T11:53:26Z",
+      "recommend_reason_zh": "体验它主打的「Your AI agent records and edits your product tutorials」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your AI agent records and edits your product tutorials\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-25T04:00:48Z",
+      "updated_at": "2026-12-01T17:24:31Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-01T11:55:00.826432Z"
+      "observed_at": "2026-12-01T17:24:58.597158Z"
     },
     {
       "id": "project_1555ed6bcb12",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-01T11:54:30.322092Z"
+      "observed_at": "2026-12-01T17:24:24.404423Z"
     },
     {
-      "id": "project_22c7ed8eb0a5",
-      "project_name": "Upgaze",
-      "url": "https://www.producthunt.com/products/upgaze",
-      "summary": "A teleprompter in your MacBook's notch, right by the camera",
+      "id": "project_f28ee49b5265",
+      "project_name": "RELAI Agent Eval Loop",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "summary": "Make your coding agent measurably better at your codebase",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「A teleprompter in your MacBook's notch, right by the camera」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"A teleprompter in your MacBook's notch, right by the camera\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-30T19:54:23Z",
-      "updated_at": "2026-12-01T11:51:51Z",
+      "recommend_reason_zh": "体验它主打的「Make your coding agent measurably better at your codebase」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Make your coding agent measurably better at your codebase\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-20T20:24:14Z",
+      "updated_at": "2026-12-01T17:24:29Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-01T11:55:00.826432Z"
+      "observed_at": "2026-12-01T17:24:58.597158Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 392,
+      "duration_ms": 364,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 139,
+      "duration_ms": 156,
       "error": null
     }
   ]

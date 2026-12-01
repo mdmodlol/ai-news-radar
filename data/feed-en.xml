@@ -5,15 +5,47 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 11:54:30 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 17:24:24 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>State of Open Source on Hugging Face: Fall 2026</title>
-<link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-<guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-<description>State of Open Source on Hugging Face: Fall 2026 (Hugging Face Blog)</description>
+<title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+<link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
+<description>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI and AWS expand partnership at re:Invent</title>
+<link>https://openai.com/index/openai-aws-reinvent-2026</link>
+<guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+<description>OpenAI and AWS expand partnership at re:Invent (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+</item>
+<item>
+<title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</link>
+<guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</guid>
+<description>CellGemma: Predicting cell responses to help accelerate cancer research (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+</item>
+<item>
+<title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
+<link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
+<description>Harness Engineering Through Configuration: What VAKRA Taught CUGA (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
+</item>
+<item>
+<title>Accurate scientific data curation and citation verification with Google Antigravity</title>
+<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</link>
+<guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</guid>
+<description>Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
 </item>
 <item>
 <title>Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
@@ -32,22 +64,6 @@
 <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
 </item>
 <item>
-<title>How agents are reshaping software engineering</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</guid>
-<description>How agents are reshaping software engineering (Google AI Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-<description>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
-</item>
-<item>
 <title>Automation and more in GitHub Copilot for JetBrains</title>
 <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
 <guid isPermaLink="true">https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</guid>
@@ -56,28 +72,20 @@
 <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
 </item>
 <item>
+<title>State of Open Source on Hugging Face: Fall 2026</title>
+<link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+<guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+<description>State of Open Source on Hugging Face: Fall 2026 (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+</item>
+<item>
 <title>OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一</title>
 <link>https://www.aibase.com/news/32637</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32637</guid>
 <description>OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 01 Dec 2026 11:54:30 +0000</pubDate>
-</item>
-<item>
-<title>We're rolling out a new model training control for Search Services History.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-services-history-controls</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-services-history-controls</guid>
-<description>We're rolling out a new model training control for Search Services History. (Google AI Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-<link>https://huggingface.co/blog/allenai/olmicro</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-<description>Introducing Olmicro: Small, efficient hybrid models built in the open (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
 </item>
 <item>
 <title>Deprecating redirect URI fragments for OAuth and GitHub Apps</title>
@@ -94,14 +102,6 @@
 <description>咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 01 Dec 2026 11:54:30 +0000</pubDate>
-</item>
-<item>
-<title>AutoFA: Towards Targeted AI Improvement</title>
-<link>https://huggingface.co/blog/nvidia/autofa</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
-<description>AutoFA: Towards Targeted AI Improvement (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Code Quality enablement and disablement fixes</title>
@@ -144,14 +144,6 @@
 <pubDate>Tue, 01 Dec 2026 11:54:30 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
-<link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier</guid>
-<description>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier (TechCrunch AI)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 30 Nov 2026 16:20:00 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则</title>
 <link>https://www.aibase.com/news/32629</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32629</guid>
@@ -160,12 +152,20 @@
 <pubDate>Tue, 01 Dec 2026 07:46:14 +0000</pubDate>
 </item>
 <item>
-<title>Fere AI 2.0 — Pick an AI agent, fund it, and it trades for you 24/7</title>
-<link>https://www.producthunt.com/products/fere-ai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/fere-ai</guid>
-<description>Pick an AI agent, fund it, and it trades for you 24/7 (Product Hunt)</description>
+<title>RELAI Agent Eval Loop — Make your coding agent measurably better at your codebase</title>
+<link>https://www.producthunt.com/products/relai-agent-eval-loop</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/relai-agent-eval-loop</guid>
+<description>Make your coding agent measurably better at your codebase (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Tue, 01 Dec 2026 07:44:07 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 17:24:58 +0000</pubDate>
+</item>
+<item>
+<title>B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成</title>
+<link>https://www.aibase.com/news/32628</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32628</guid>
+<description>B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 01 Dec 2026 07:46:14 +0000</pubDate>
 </item>
 </channel>
 </rss>
