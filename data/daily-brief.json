@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-01T17:24:24.404423Z",
+  "generated_at": "2026-12-02T12:30:17.155651Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_cf3fa0b5f905",
+      "title": "Codex CLI 0.173.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+          "title": "Codex CLI 0.173.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.173.0",
+          "title_original": "Codex CLI 0.173.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+          "title": "Codex CLI 0.173.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.173.0",
+          "title_original": "Codex CLI 0.173.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8363,
+      "importance": 0.8363,
+      "importance_score": 0.8363,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8348,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T00:00:00Z",
+      "latest_at": "2026-12-02T00:00:00Z",
+      "primary_item": {
+        "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+        "title": "Codex CLI 0.173.0",
+        "title_zh": null,
+        "title_en": "Codex CLI 0.173.0",
+        "title_original": "Codex CLI 0.173.0",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
     {
       "story_id": "story_bdb41cb022cf",
       "title": "DR Tulu 2 简介：在不同模拟环境中训练的开放式深度研究代理 / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8562,
-      "importance": 0.8562,
-      "importance_score": 0.8562,
+      "score": 0.8138,
+      "importance": 0.8138,
+      "importance_score": 0.8138,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9792,
+        "recency": 0.7432,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +174,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
+    {
+      "story_id": "story_7a3554849546",
+      "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+          "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+          "title_zh": "目标组织模型规则正在关闭",
+          "title_en": "Targeted organization model rules are closing down",
+          "title_original": "Targeted organization model rules are closing down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T22:10:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+          "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+          "title_zh": "目标组织模型规则正在关闭",
+          "title_en": "Targeted organization model rules are closing down",
+          "title_original": "Targeted organization model rules are closing down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T22:10:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8104,
+      "importance": 0.8104,
+      "importance_score": 0.8104,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8131,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T22:10:45Z",
+      "latest_at": "2026-12-01T22:10:45Z",
+      "primary_item": {
+        "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+        "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+        "title_zh": "目标组织模型规则正在关闭",
+        "title_en": "Targeted organization model rules are closing down",
+        "title_original": "Targeted organization model rules are closing down",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
@@ -139,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8497,
-      "importance": 0.8497,
-      "importance_score": 0.8497,
+      "score": 0.8068,
+      "importance": 0.8068,
+      "importance_score": 0.8068,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.987,
+        "recency": 0.7491,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
@@ -226,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.843,
-      "importance": 0.843,
-      "importance_score": 0.843,
+      "score": 0.7999,
+      "importance": 0.7999,
+      "importance_score": 0.7999,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9946,
+        "recency": 0.7549,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
@@ -313,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.856,
-      "importance": 0.856,
-      "importance_score": 0.856,
+      "score": 0.8136,
+      "importance": 0.8136,
+      "importance_score": 0.8136,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9776,
+        "recency": 0.742,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +522,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
+    {
+      "story_id": "story_70efe13a5c18",
+      "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
+          "title_en": "Upcoming GitHub platform limits protect the customer experience",
+          "title_original": "Upcoming GitHub platform limits protect the customer experience",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T21:10:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
+          "title_en": "Upcoming GitHub platform limits protect the customer experience",
+          "title_original": "Upcoming GitHub platform limits protect the customer experience",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T21:10:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8083,
+      "importance": 0.8083,
+      "importance_score": 0.8083,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8014,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T21:10:28Z",
+      "latest_at": "2026-12-01T21:10:28Z",
+      "primary_item": {
+        "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+        "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+        "title_zh": "即将推出的 GitHub 平台限制可保护客户体验",
+        "title_en": "Upcoming GitHub platform limits protect the customer experience",
+        "title_original": "Upcoming GitHub platform limits protect the customer experience",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
@@ -400,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8429,
-      "importance": 0.8429,
-      "importance_score": 0.8429,
+      "score": 0.7998,
+      "importance": 0.7998,
+      "importance_score": 0.7998,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9938,
+        "recency": 0.7543,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,378 +696,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_2e1151571456",
-      "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
-          "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T21:12:27Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
-          "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T21:12:27Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8065,
-      "importance": 0.8065,
-      "importance_score": 0.8065,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.747,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T21:12:27Z",
-      "latest_at": "2026-11-30T21:12:27Z",
-      "primary_item": {
-        "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-        "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-        "title_zh": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用",
-        "title_en": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-        "title_original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_3f9b121f2322",
-      "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "primary_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
-          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:30:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
-          "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:30:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7995,
-      "importance": 0.7995,
-      "importance_score": 0.7995,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7081,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:30:00Z",
-      "latest_at": "2026-11-30T17:30:00Z",
-      "primary_item": {
-        "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-        "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "title_zh": "更多代理，更少盲点：GitHub Copilot 代码审查内部",
-        "title_en": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_169880b435d9",
-      "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "primary_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
-          "title_en": "Automation and more in GitHub Copilot for JetBrains",
-          "title_original": "Automation and more in GitHub Copilot for JetBrains",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:59:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
-          "title_en": "Automation and more in GitHub Copilot for JetBrains",
-          "title_original": "Automation and more in GitHub Copilot for JetBrains",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:59:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8041,
-      "importance": 0.8041,
-      "importance_score": 0.8041,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7341,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T19:59:59Z",
-      "latest_at": "2026-11-30T19:59:59Z",
-      "primary_item": {
-        "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-        "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-        "title_zh": "GitHub Copilot for JetBrains 中的自动化及更多内容",
-        "title_en": "Automation and more in GitHub Copilot for JetBrains",
-        "title_original": "Automation and more in GitHub Copilot for JetBrains",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_8c3e721b15c9",
-      "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
-          "title_en": "State of Open Source on Hugging Face: Fall 2026",
-          "title_original": "State of Open Source on Hugging Face: Fall 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T22:15:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-          "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
-          "title_en": "State of Open Source on Hugging Face: Fall 2026",
-          "title_original": "State of Open Source on Hugging Face: Fall 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T22:15:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8165,
-      "importance": 0.8165,
-      "importance_score": 0.8165,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7583,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T22:15:02Z",
-      "latest_at": "2026-11-30T22:15:02Z",
-      "primary_item": {
-        "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-        "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-        "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
-        "title_en": "State of Open Source on Hugging Face: Fall 2026",
-        "title_original": "State of Open Source on Hugging Face: Fall 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_936f25d7bc83",
-      "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-      "url": "https://www.aibase.com/news/32637",
-      "primary_url": "https://www.aibase.com/news/32637",
+      "story_id": "story_2734858a5d05",
+      "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+      "url": "https://www.aibase.com/news/32661",
+      "primary_url": "https://www.aibase.com/news/32661",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
-          "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-          "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
+          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
           "title_en": null,
-          "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32637",
+          "url": "https://www.aibase.com/news/32661",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -817,33 +730,33 @@
       ],
       "items": [
         {
-          "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
-          "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-          "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
+          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
           "title_en": null,
-          "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32637",
+          "url": "https://www.aibase.com/news/32661",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9237,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -851,17 +764,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T11:54:30.322092Z",
-      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
-        "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-        "title_zh": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+        "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
+        "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+        "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
         "title_en": null,
-        "title_original": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+        "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32637",
+        "url": "https://www.aibase.com/news/32661",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -869,30 +782,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_d8bf4ce38350",
-      "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
-      "primary_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "story_id": "story_f197c8c1db31",
+      "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
-          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "id": "42603a05b6644334547da39521bf6428edd1af5f",
+          "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+          "title_zh": "重建的 GitHub 命令面板",
+          "title_en": "The GitHub command palette, rebuilt",
+          "title_original": "The GitHub command palette, rebuilt",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T23:04:03Z",
+          "published_at": "2026-12-01T20:08:10Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -903,33 +816,33 @@
       ],
       "items": [
         {
-          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
-          "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "id": "42603a05b6644334547da39521bf6428edd1af5f",
+          "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+          "title_zh": "重建的 GitHub 命令面板",
+          "title_en": "The GitHub command palette, rebuilt",
+          "title_original": "The GitHub command palette, rebuilt",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T23:04:03Z",
+          "published_at": "2026-12-01T20:08:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
+      "score": 0.8061,
+      "importance": 0.8061,
+      "importance_score": 0.8061,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7673,
+        "recency": 0.7895,
         "story_heat": 0.0
       },
       "category": "official",
@@ -938,17 +851,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T23:04:03Z",
-      "latest_at": "2026-11-30T23:04:03Z",
+      "earliest_at": "2026-12-01T20:08:10Z",
+      "latest_at": "2026-12-01T20:08:10Z",
       "primary_item": {
-        "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-        "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-        "title_zh": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段",
-        "title_en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-        "title_original": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "id": "42603a05b6644334547da39521bf6428edd1af5f",
+        "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+        "title_zh": "重建的 GitHub 命令面板",
+        "title_en": "The GitHub command palette, rebuilt",
+        "title_original": "The GitHub command palette, rebuilt",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -956,30 +869,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_33b4eb7b4caf",
-      "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-      "url": "https://www.aibase.com/news/32636",
-      "primary_url": "https://www.aibase.com/news/32636",
+      "story_id": "story_e4e92e2b2a81",
+      "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+      "url": "https://www.aibase.com/news/32663",
+      "primary_url": "https://www.aibase.com/news/32663",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
-          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-          "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
+          "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
           "title_en": null,
-          "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32636",
+          "url": "https://www.aibase.com/news/32663",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -990,33 +903,33 @@
       ],
       "items": [
         {
-          "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
-          "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-          "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
+          "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
           "title_en": null,
-          "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+          "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32636",
+          "url": "https://www.aibase.com/news/32663",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9237,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1024,17 +937,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T11:54:30.322092Z",
-      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "38e50dc0cf7c977f3d1834851ed2265c905d1a6c",
-        "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-        "title_zh": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+        "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
+        "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+        "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
         "title_en": null,
-        "title_original": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+        "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32636",
+        "url": "https://www.aibase.com/news/32663",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1042,117 +955,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_0121a07132e2",
-      "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "primary_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "title_zh": "GitHub 代码质量启用和禁用修复",
-          "title_en": "GitHub Code Quality enablement and disablement fixes",
-          "title_original": "GitHub Code Quality enablement and disablement fixes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:41:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "title_zh": "GitHub 代码质量启用和禁用修复",
-          "title_en": "GitHub Code Quality enablement and disablement fixes",
-          "title_original": "GitHub Code Quality enablement and disablement fixes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:41:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7956,
-      "importance": 0.7956,
-      "importance_score": 0.7956,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7309,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T19:41:45Z",
-      "latest_at": "2026-11-30T19:41:45Z",
-      "primary_item": {
-        "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-        "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-        "title_zh": "GitHub 代码质量启用和禁用修复",
-        "title_en": "GitHub Code Quality enablement and disablement fixes",
-        "title_original": "GitHub Code Quality enablement and disablement fixes",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_f59a20d63bf5",
-      "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-      "url": "https://www.aibase.com/news/32640",
-      "primary_url": "https://www.aibase.com/news/32640",
+      "story_id": "story_80b8e595a070",
+      "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+      "url": "https://www.aibase.com/news/32662",
+      "primary_url": "https://www.aibase.com/news/32662",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3f6412a08be41695e142275ad8f66d091774e453",
-          "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-          "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "id": "c69fa303f42163935954d595f4989e6a468506db",
+          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
           "title_en": null,
-          "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32640",
+          "url": "https://www.aibase.com/news/32662",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1163,33 +989,33 @@
       ],
       "items": [
         {
-          "id": "3f6412a08be41695e142275ad8f66d091774e453",
-          "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-          "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "id": "c69fa303f42163935954d595f4989e6a468506db",
+          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
           "title_en": null,
-          "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+          "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32640",
+          "url": "https://www.aibase.com/news/32662",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9237,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1197,17 +1023,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T11:54:30.322092Z",
-      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "3f6412a08be41695e142275ad8f66d091774e453",
-        "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-        "title_zh": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+        "id": "c69fa303f42163935954d595f4989e6a468506db",
+        "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+        "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
         "title_en": null,
-        "title_original": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+        "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32640",
+        "url": "https://www.aibase.com/news/32662",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1215,117 +1041,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_ef1ea2648f01",
-      "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "primary_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "title_zh": "npm 批量批准发布暂存包",
-          "title_en": "npm batch approval releases for staged packages",
-          "title_original": "npm batch approval releases for staged packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:36:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-          "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-          "title_zh": "npm 批量批准发布暂存包",
-          "title_en": "npm batch approval releases for staged packages",
-          "title_original": "npm batch approval releases for staged packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:36:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7917,
-      "importance": 0.7917,
-      "importance_score": 0.7917,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7092,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:36:51Z",
-      "latest_at": "2026-11-30T17:36:51Z",
-      "primary_item": {
-        "id": "3e004623c6dbbbc17c5f4d3f74d7152935676dca",
-        "title": "npm 批量批准发布暂存包 / npm batch approval releases for staged packages",
-        "title_zh": "npm 批量批准发布暂存包",
-        "title_en": "npm batch approval releases for staged packages",
-        "title_original": "npm batch approval releases for staged packages",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
-      }
-    },
-    {
-      "story_id": "story_0a1823092115",
-      "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-      "url": "https://www.aibase.com/news/32638",
-      "primary_url": "https://www.aibase.com/news/32638",
+      "story_id": "story_297f87d31a7c",
+      "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+      "url": "https://www.aibase.com/news/32665",
+      "primary_url": "https://www.aibase.com/news/32665",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
-          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-          "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
+          "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
           "title_en": null,
-          "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32638",
+          "url": "https://www.aibase.com/news/32665",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1336,33 +1075,33 @@
       ],
       "items": [
         {
-          "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
-          "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-          "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
+          "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
           "title_en": null,
-          "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+          "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32638",
+          "url": "https://www.aibase.com/news/32665",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9237,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1370,17 +1109,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T11:54:30.322092Z",
-      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
-        "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-        "title_zh": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+        "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
+        "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+        "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
         "title_en": null,
-        "title_original": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+        "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32638",
+        "url": "https://www.aibase.com/news/32665",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1388,30 +1127,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_232cea086c81",
-      "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-      "url": "https://www.aibase.com/news/32641",
-      "primary_url": "https://www.aibase.com/news/32641",
+      "story_id": "story_f8a352b9907e",
+      "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+      "url": "https://www.aibase.com/news/32660",
+      "primary_url": "https://www.aibase.com/news/32660",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
-          "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-          "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
+          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
           "title_en": null,
-          "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32641",
+          "url": "https://www.aibase.com/news/32660",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1422,33 +1161,33 @@
       ],
       "items": [
         {
-          "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
-          "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-          "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
+          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
           "title_en": null,
-          "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+          "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32641",
+          "url": "https://www.aibase.com/news/32660",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T11:54:30.322092Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9237,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1456,17 +1195,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T11:54:30.322092Z",
-      "latest_at": "2026-12-01T11:54:30.322092Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
-        "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-        "title_zh": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+        "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
+        "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+        "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
         "title_en": null,
-        "title_original": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+        "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32641",
+        "url": "https://www.aibase.com/news/32660",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1474,30 +1213,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_640620246409",
-      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-      "url": "https://www.aibase.com/news/32629",
-      "primary_url": "https://www.aibase.com/news/32629",
+      "story_id": "story_1eabd36341d2",
+      "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+      "url": "https://www.aibase.com/news/32659",
+      "primary_url": "https://www.aibase.com/news/32659",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
+          "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
           "title_en": null,
-          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32629",
+          "url": "https://www.aibase.com/news/32659",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1508,50 +1247,51 @@
       ],
       "items": [
         {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
+          "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
           "title_en": null,
-          "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32629",
+          "url": "https://www.aibase.com/news/32659",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7442,
-      "importance": 0.7442,
-      "importance_score": 0.7442,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8701,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-        "title_zh": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
+        "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+        "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
         "title_en": null,
-        "title_original": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32629",
+        "url": "https://www.aibase.com/news/32659",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1559,11 +1299,215 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_a3b402279349",
+      "story_id": "story_775e06a9bd40",
+      "title": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体 / Atelier Social MCP — Let your AI agent run your social media",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "primary_url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "62c2a5dab30c36493db3c9a7c72e90c88557fe63",
+          "title": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体 / Atelier Social MCP — Let your AI agent run your social media",
+          "title_zh": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体",
+          "title_en": "Atelier Social MCP — Let your AI agent run your social media",
+          "title_original": "Atelier Social MCP — Let your AI agent run your social media",
+          "summary": "Let your AI agent run your social media",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-01T23:03:56Z",
+          "updated_at": "2026-12-02T12:26:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "1d6818c42ce9a08ad11d989e184bd95ca4b01ff1",
+          "title": "Atelier Social MCP",
+          "title_zh": null,
+          "title_en": "Atelier Social MCP",
+          "title_original": "Atelier Social MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T12:06:52.403000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "62c2a5dab30c36493db3c9a7c72e90c88557fe63",
+          "title": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体 / Atelier Social MCP — Let your AI agent run your social media",
+          "title_zh": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体",
+          "title_en": "Atelier Social MCP — Let your AI agent run your social media",
+          "title_original": "Atelier Social MCP — Let your AI agent run your social media",
+          "summary": "Let your AI agent run your social media",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-01T23:03:56Z",
+          "updated_at": "2026-12-02T12:26:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "1d6818c42ce9a08ad11d989e184bd95ca4b01ff1",
+          "title": "Atelier Social MCP",
+          "title_zh": null,
+          "title_en": "Atelier Social MCP",
+          "title_original": "Atelier Social MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T12:06:52.403000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9991,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T12:06:52.403000Z",
+      "latest_at": "2026-12-02T12:26:40Z",
+      "primary_item": {
+        "id": "62c2a5dab30c36493db3c9a7c72e90c88557fe63",
+        "title": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体 / Atelier Social MCP — Let your AI agent run your social media",
+        "title_zh": "Atelier Social MCP — 让您的 AI 代理运行您的社交媒体",
+        "title_en": "Atelier Social MCP — Let your AI agent run your social media",
+        "title_original": "Atelier Social MCP — Let your AI agent run your social media",
+        "summary": "Let your AI agent run your social media",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/atelier-social-mcp",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
+    {
+      "story_id": "story_dfcb66c7f9db",
+      "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+      "url": "https://www.aibase.com/news/32664",
+      "primary_url": "https://www.aibase.com/news/32664",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "76f195e210ff833a65a153f870bc095ac81cd0e2",
+          "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "title_zh": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "title_en": null,
+          "title_original": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32664",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-02T12:30:17.155651Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "76f195e210ff833a65a153f870bc095ac81cd0e2",
+          "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "title_zh": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "title_en": null,
+          "title_original": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32664",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-02T12:30:17.155651Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
+      "primary_item": {
+        "id": "76f195e210ff833a65a153f870bc095ac81cd0e2",
+        "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+        "title_zh": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+        "title_en": null,
+        "title_original": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32664",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
+    {
+      "story_id": "story_b4fa82129bc9",
       "title": "RELAI Agent Eval Loop — 让您的编码代理在您的代码库上表现得更好 / RELAI Agent Eval Loop — Make your coding agent measurably better at your codebase",
       "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
       "primary_url": "https://www.producthunt.com/products/relai-agent-eval-loop",
@@ -1583,7 +1527,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-20T20:24:14Z",
-          "updated_at": "2026-12-01T17:24:29Z",
+          "updated_at": "2026-12-02T11:11:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1622,7 +1566,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-20T20:24:14Z",
-          "updated_at": "2026-12-01T17:24:29Z",
+          "updated_at": "2026-12-02T11:11:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1644,23 +1588,23 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5908,
+      "importance": 0.5908,
+      "importance_score": 0.5908,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9812,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-01T17:24:29Z",
-      "latest_at": "2026-12-01T17:24:58.020000Z",
+      "earliest_at": "2026-12-01T17:24:58.020000Z",
+      "latest_at": "2026-12-02T11:11:20Z",
       "primary_item": {
         "id": "119919d4bb7729a79a4cc687a7dbd87169932da0",
         "title": "RELAI Agent Eval Loop — 让您的编码代理在您的代码库上表现得更好 / RELAI Agent Eval Loop — Make your coding agent measurably better at your codebase",
@@ -1677,30 +1621,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     },
     {
-      "story_id": "story_da5cd48ac31c",
-      "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-      "url": "https://www.aibase.com/news/32628",
-      "primary_url": "https://www.aibase.com/news/32628",
+      "story_id": "story_069c00ef9120",
+      "title": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
+      "url": "https://www.aibase.com/news/32667",
+      "primary_url": "https://www.aibase.com/news/32667",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "id": "95c9feb99e4b22e4a339b52f00ab50906f3c1ca0",
+          "title": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
+          "title_zh": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
           "title_en": null,
-          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_original": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32628",
+          "url": "https://www.aibase.com/news/32667",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1711,50 +1655,51 @@
       ],
       "items": [
         {
-          "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-          "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-          "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "id": "95c9feb99e4b22e4a339b52f00ab50906f3c1ca0",
+          "title": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
+          "title_zh": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
           "title_en": null,
-          "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+          "title_original": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32628",
+          "url": "https://www.aibase.com/news/32667",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T07:46:14.328558Z",
+          "published_at": "2026-12-02T12:30:17.155651Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7442,
-      "importance": 0.7442,
-      "importance_score": 0.7442,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8701,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-01T07:46:14.328558Z",
-      "latest_at": "2026-12-01T07:46:14.328558Z",
+      "earliest_at": "2026-12-02T12:30:17.155651Z",
+      "latest_at": "2026-12-02T12:30:17.155651Z",
       "primary_item": {
-        "id": "615a11067dffb436106295f7d2b05f3589af7ab1",
-        "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-        "title_zh": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "id": "95c9feb99e4b22e4a339b52f00ab50906f3c1ca0",
+        "title": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
+        "title_zh": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
         "title_en": null,
-        "title_original": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+        "title_original": "黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32628",
+        "url": "https://www.aibase.com/news/32667",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1762,7 +1707,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-01T17:25:24.496334Z"
+        "scored_at": "2026-12-02T12:34:14.095807Z"
+      }
+    },
+    {
+      "story_id": "story_ed02a749e75a",
+      "title": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "primary_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "simonwillison.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d4fdcb41dbc0235ed6c2f79466bc98b5655b0e61",
+          "title": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_zh": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_en": null,
+          "title_original": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T06:39:36.846000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "fb4db904dedcd08fddb08d82623f5eaf7803eaf9",
+          "title": "代码驱动的 AI 插画比图像模型生成的图片更实用 / Code-driven AI illustrations are more useful than images from image models",
+          "title_zh": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_en": "Code-driven AI illustrations are more useful than images from image models",
+          "title_original": "Code-driven AI illustrations are more useful than images from image models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T01:56:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "64b6f5e43b3e5022ebc1133d75a09380a45eb7fe",
+          "title": "代码驱动的 AI 插图比图像模型中的图像更有用 / Code-driven AI illustrations are more useful than images from image models",
+          "title_zh": "代码驱动的 AI 插图比图像模型中的图像更有用",
+          "title_en": "Code-driven AI illustrations are more useful than images from image models",
+          "title_original": "Code-driven AI illustrations are more useful than images from image models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50724017",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T01:56:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "d4fdcb41dbc0235ed6c2f79466bc98b5655b0e61",
+          "title": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_zh": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_en": null,
+          "title_original": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T06:39:36.846000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "fb4db904dedcd08fddb08d82623f5eaf7803eaf9",
+          "title": "代码驱动的 AI 插画比图像模型生成的图片更实用 / Code-driven AI illustrations are more useful than images from image models",
+          "title_zh": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+          "title_en": "Code-driven AI illustrations are more useful than images from image models",
+          "title_original": "Code-driven AI illustrations are more useful than images from image models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T01:56:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "64b6f5e43b3e5022ebc1133d75a09380a45eb7fe",
+          "title": "代码驱动的 AI 插图比图像模型中的图像更有用 / Code-driven AI illustrations are more useful than images from image models",
+          "title_zh": "代码驱动的 AI 插图比图像模型中的图像更有用",
+          "title_en": "Code-driven AI illustrations are more useful than images from image models",
+          "title_original": "Code-driven AI illustrations are more useful than images from image models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50724017",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T01:56:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5562,
+      "importance": 0.5562,
+      "importance_score": 0.5562,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9191,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T01:56:11Z",
+      "latest_at": "2026-12-02T06:39:36.846000Z",
+      "primary_item": {
+        "id": "d4fdcb41dbc0235ed6c2f79466bc98b5655b0e61",
+        "title": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+        "title_zh": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+        "title_en": null,
+        "title_original": "代码驱动的 AI 插画比图像模型生成的图片更实用",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "source": "simonwillison.net",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-02T12:34:14.095807Z"
       }
     }
   ]
