@@ -5,23 +5,31 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 22:43:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 16:38:27 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>The demand for frontier intelligence</title>
-<link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-<guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
-<description>The demand for frontier intelligence (OpenAI News)</description>
+<title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+<link>https://huggingface.co/blog/allenai/molmo3</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+<description>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
 </item>
 <item>
-<title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
-<link>https://huggingface.co/blog/allenai/molmoweb2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmoweb2</guid>
-<description>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning (Hugging Face Blog)</description>
+<title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+<link>https://openai.com/business/customer-stories/intuit</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+<description>Intuit and OpenAI build NightFalcon to secure complex workflows (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
+<link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+<guid isPermaLink="true">https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
+<description>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
 </item>
 <item>
 <title>How do you build securely when AI is writing more of the code?</title>
@@ -40,132 +48,124 @@
 <pubDate>Wed, 02 Dec 2026 18:22:05 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.173.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>Codex CLI 0.173.0 (OpenAI Codex Changelog)</description>
+<title>How Leave a Nest’s CIO caught an outdated slide with his dot</title>
+<link>https://openai.com/business/customer-stories/leave-a-nest</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
+<description>How Leave a Nest’s CIO caught an outdated slide with his dot (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
-<link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
-<description>EVA-Bench Goes Multilingual: What English Scores Don't Tell You (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
-</item>
-<item>
-<title>Billing usage report API limited to the past 24 months</title>
-<link>https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</guid>
-<description>Billing usage report API limited to the past 24 months (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 16:31:54 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
-<link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-<guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
-<description>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
-</item>
-<item>
-<title>Usage reports now include a user ID column</title>
-<link>https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</guid>
-<description>Usage reports now include a user ID column (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 16:07:21 +0000</pubDate>
-</item>
-<item>
-<title>Voice Code Bench joins the Open ASR Leaderboard</title>
-<link>https://huggingface.co/blog/voice-code-bench</link>
-<guid isPermaLink="true">https://huggingface.co/blog/voice-code-bench</guid>
-<description>Voice Code Bench joins the Open ASR Leaderboard (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Bringing dots to more people in ChatGPT</title>
-<link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-<guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-<description>Bringing dots to more people in ChatGPT (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示</title>
-<link>https://www.aibase.com/news/32661</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32661</guid>
-<description>PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示 (AIbase)</description>
+<title>ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放</title>
+<link>https://www.aibase.com/news/32695</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32695</guid>
+<description>ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 16:38:27 +0000</pubDate>
 </item>
 <item>
-<title>pull_request_target enforcement begins December 2</title>
-<link>https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo</guid>
-<description>pull_request_target enforcement begins December 2 (GitHub Changelog)</description>
+<title>The demand for frontier intelligence</title>
+<link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+<guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+<description>The demand for frontier intelligence (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Wed, 02 Dec 2026 13:44:10 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场</title>
-<link>https://www.aibase.com/news/32663</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32663</guid>
-<description>不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场 (AIbase)</description>
+<title>小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售</title>
+<link>https://www.aibase.com/news/32694</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32694</guid>
+<description>小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 16:38:27 +0000</pubDate>
 </item>
 <item>
-<title>新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷</title>
-<link>https://www.aibase.com/news/32662</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32662</guid>
-<description>新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷 (AIbase)</description>
+<title>灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务</title>
+<link>https://www.aibase.com/news/32693</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32693</guid>
+<description>灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 16:38:27 +0000</pubDate>
 </item>
 <item>
-<title>纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作</title>
-<link>https://www.aibase.com/news/32665</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32665</guid>
-<description>纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作 (AIbase)</description>
+<title>AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心</title>
+<link>https://www.aibase.com/news/32691</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32691</guid>
+<description>AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 15:43:27 +0000</pubDate>
 </item>
 <item>
-<title>腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%</title>
-<link>https://www.aibase.com/news/32660</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32660</guid>
-<description>腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10% (AIbase)</description>
+<title>Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力</title>
+<link>https://www.aibase.com/news/32688</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32688</guid>
+<description>Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 15:38:27 +0000</pubDate>
 </item>
 <item>
-<title>连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议</title>
-<link>https://www.aibase.com/news/32659</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32659</guid>
-<description>连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议 (AIbase)</description>
+<title>OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销</title>
+<link>https://www.aibase.com/news/32689</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32689</guid>
+<description>OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 02 Dec 2026 12:30:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 15:38:27 +0000</pubDate>
 </item>
 <item>
-<title>Atelier Social MCP — Let your AI agent run your social media</title>
-<link>https://www.producthunt.com/products/atelier-social-mcp</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/atelier-social-mcp</guid>
-<description>Let your AI agent run your social media (Product Hunt)</description>
+<title>Grok Build — Cursor is now Grok Build, rewritten from scratch</title>
+<link>https://www.producthunt.com/products/grok-build</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/grok-build</guid>
+<description>Cursor is now Grok Build, rewritten from scratch (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Wed, 02 Dec 2026 19:53:40 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 16:41:05 +0000</pubDate>
 </item>
 <item>
-<title>后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等</title>
-<link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-<guid isPermaLink="true">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
-<description>后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等 (lists.zx2c4.com)</description>
+<title>特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代</title>
+<link>https://www.aibase.com/news/32690</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32690</guid>
+<description>特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Thu, 03 Dec 2026 15:38:27 +0000</pubDate>
+</item>
+<item>
+<title>athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT</title>
+<link>https://www.producthunt.com/products/athletedata-mcp</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/athletedata-mcp</guid>
+<description>Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Thu, 03 Dec 2026 16:39:06 +0000</pubDate>
+</item>
+<item>
+<title>AI杀伤链剖析</title>
+<link>https://ai-killchain.airwars.org</link>
+<guid isPermaLink="true">https://ai-killchain.airwars.org</guid>
+<description>AI杀伤链剖析 (ai-killchain.airwars.org)</description>
 <category>Multi-source buzz</category>
-<pubDate>Wed, 02 Dec 2026 22:23:31 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 10:37:35 +0000</pubDate>
+</item>
+<item>
+<title>ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长</title>
+<link>https://www.aibase.com/news/32683</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32683</guid>
+<description>ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Thu, 03 Dec 2026 14:38:27 +0000</pubDate>
+</item>
+<item>
+<title>Wiro AI — AI agents with their own computer do the work you outsource</title>
+<link>https://www.producthunt.com/products/wiro-ai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/wiro-ai</guid>
+<description>AI agents with their own computer do the work you outsource (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Thu, 03 Dec 2026 16:41:07 +0000</pubDate>
+</item>
+<item>
+<title>AI 采用是一个组织设计问题</title>
+<link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
+<guid isPermaLink="true">https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</guid>
+<description>AI 采用是一个组织设计问题 (cottageindustry.ai)</description>
+<category>Multi-source buzz</category>
+<pubDate>Wed, 02 Dec 2026 23:43:39 +0000</pubDate>
 </item>
 </channel>
 </rss>
