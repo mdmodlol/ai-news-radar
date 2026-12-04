@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:38:02.572284Z",
+  "generated_at": "2026-12-04T13:46:19.161256Z",
   "date": "2026-12-04",
   "total_items": 4,
   "items": [
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-04T11:33:42.811845Z"
+      "observed_at": "2026-12-04T13:42:01.225215Z"
     },
     {
       "id": "project_5d96f9b6def1",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「Make complete videos in Pictory, Claude, or ChatGPT」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Make complete videos in Pictory, Claude, or ChatGPT\") and see whether it solves a problem you have right now.",
       "published_at": "2026-11-27T17:12:04Z",
-      "updated_at": "2026-12-04T11:32:01Z",
+      "updated_at": "2026-12-04T13:45:00Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-04T11:37:50.779365Z"
+      "observed_at": "2026-12-04T13:46:07.523390Z"
     },
     {
       "id": "project_1fb256ce62b7",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-04T11:33:42.811845Z"
+      "observed_at": "2026-12-04T13:42:01.225215Z"
     },
     {
-      "id": "project_4b14afdd8d68",
-      "project_name": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "summary": "AI that works for every role",
+      "id": "project_0f6deded5a47",
+      "project_name": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "summary": "Every model and tool your agents need",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI that works for every role」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI that works for every role\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-03T11:31:14Z",
-      "updated_at": "2026-12-04T11:34:07Z",
+      "recommend_reason_zh": "体验它主打的「Every model and tool your agents need」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Every model and tool your agents need\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-07-02T13:33:06Z",
+      "updated_at": "2026-12-04T13:44:18Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-04T11:37:50.779365Z"
+      "observed_at": "2026-12-04T13:46:07.523390Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1348,
+      "duration_ms": 213,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 48,
-      "duration_ms": 99,
+      "duration_ms": 102,
       "error": null
     }
   ]
