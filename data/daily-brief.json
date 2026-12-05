@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T22:01:57.693777Z",
+  "generated_at": "2026-12-04T23:57:05.424314Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_6823ca6b5e4f",
-      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "story_id": "story_d693488d2fd6",
+      "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
-          "title_en": "GitHub Copilot in VS Code, November 2026 releases",
-          "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
+          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+          "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+          "title_en": "Copilot usage metrics API adds user pull request activity",
+          "title_original": "Copilot usage metrics API adds user pull request activity",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z",
+          "published_at": "2026-12-04T22:38:42Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -34,33 +34,33 @@
       ],
       "items": [
         {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
-          "title_en": "GitHub Copilot in VS Code, November 2026 releases",
-          "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
+          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+          "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+          "title_en": "Copilot usage metrics API adds user pull request activity",
+          "title_original": "Copilot usage metrics API adds user pull request activity",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z",
+          "published_at": "2026-12-04T22:38:42Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8491,
-      "importance": 0.8491,
-      "importance_score": 0.8491,
+      "score": 0.8486,
+      "importance": 0.8486,
+      "importance_score": 0.8486,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9837,
+        "recency": 0.9813,
         "story_heat": 0.0
       },
       "category": "official",
@@ -69,17 +69,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T20:53:47Z",
-      "latest_at": "2026-12-04T20:53:47Z",
+      "earliest_at": "2026-12-04T22:38:42Z",
+      "latest_at": "2026-12-04T22:38:42Z",
       "primary_item": {
-        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-        "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
-        "title_en": "GitHub Copilot in VS Code, November 2026 releases",
-        "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+        "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
+        "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+        "title_zh": "Copilot 使用指标 API 添加了用户拉取请求活动",
+        "title_en": "Copilot usage metrics API adds user pull request activity",
+        "title_original": "Copilot usage metrics API adds user pull request activity",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8438,
-      "importance": 0.8438,
-      "importance_score": 0.8438,
+      "score": 0.8393,
+      "importance": 0.8393,
+      "importance_score": 0.8393,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.91,
+        "recency": 0.8851,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
+      "score": 0.8325,
+      "importance": 0.8325,
+      "importance_score": 0.8325,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9166,
+        "recency": 0.8915,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
+      }
+    },
+    {
+      "story_id": "story_6823ca6b5e4f",
+      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+          "title_en": "GitHub Copilot in VS Code, November 2026 releases",
+          "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T20:53:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+          "title_en": "GitHub Copilot in VS Code, November 2026 releases",
+          "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T20:53:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8442,
+      "importance": 0.8442,
+      "importance_score": 0.8442,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9568,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T20:53:47Z",
+      "latest_at": "2026-12-04T20:53:47Z",
+      "primary_item": {
+        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+        "title_zh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+        "title_en": "GitHub Copilot in VS Code, November 2026 releases",
+        "title_original": "GitHub Copilot in VS Code, November 2026 releases",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -313,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8169,
-      "importance": 0.8169,
-      "importance_score": 0.8169,
+      "score": 0.8134,
+      "importance": 0.8134,
+      "importance_score": 0.8134,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7275,
+        "recency": 0.7076,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,30 +435,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
-      "story_id": "story_4c0993555f67",
-      "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "story_id": "story_39ce4873150b",
+      "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
-          "title_en": "Repository code coverage view is now in public preview",
-          "title_original": "Repository code coverage view is now in public preview",
+          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
+          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+          "title_zh": "账单联系人电子邮件验证现已可用",
+          "title_en": "Billing contact email verification is now available",
+          "title_original": "Billing contact email verification is now available",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z",
+          "published_at": "2026-12-04T23:13:59Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -382,33 +469,33 @@
       ],
       "items": [
         {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
-          "title_en": "Repository code coverage view is now in public preview",
-          "title_original": "Repository code coverage view is now in public preview",
+          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
+          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+          "title_zh": "账单联系人电子邮件验证现已可用",
+          "title_en": "Billing contact email verification is now available",
+          "title_original": "Billing contact email verification is now available",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z",
+          "published_at": "2026-12-04T23:13:59Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8341,
-      "importance": 0.8341,
-      "importance_score": 0.8341,
+      "score": 0.8421,
+      "importance": 0.8421,
+      "importance_score": 0.8421,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.945,
+        "recency": 0.9897,
         "story_heat": 0.0
       },
       "category": "official",
@@ -417,17 +504,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T18:06:45Z",
-      "latest_at": "2026-12-04T18:06:45Z",
+      "earliest_at": "2026-12-04T23:13:59Z",
+      "latest_at": "2026-12-04T23:13:59Z",
       "primary_item": {
-        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-        "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-        "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
-        "title_en": "Repository code coverage view is now in public preview",
-        "title_original": "Repository code coverage view is now in public preview",
+        "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
+        "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
+        "title_zh": "账单联系人电子邮件验证现已可用",
+        "title_en": "Billing contact email verification is now available",
+        "title_original": "Billing contact email verification is now available",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+        "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -435,7 +522,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
+      }
+    },
+    {
+      "story_id": "story_aec446950507",
+      "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "primary_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
+          "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
+          "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
+          "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
+          "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8074,
+      "importance": 0.8074,
+      "importance_score": 0.8074,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7076,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
+        "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
+        "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+        "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+        "title_original": "Sierra completes 3 months of work in 2 days with Codex",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -487,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8109,
-      "importance": 0.8109,
-      "importance_score": 0.8109,
+      "score": 0.8074,
+      "importance": 0.8074,
+      "importance_score": 0.8074,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7275,
+        "recency": 0.7076,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,30 +696,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
-      "story_id": "story_d04ff5aabf1c",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "story_id": "story_653031daa987",
+      "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
+          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
+          "title_zh": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌",
+          "title_en": "New GitHub Apps and OAuth apps require expiring user tokens",
+          "title_original": "New GitHub Apps and OAuth apps require expiring user tokens",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z",
+          "published_at": "2026-12-04T22:59:55Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -556,33 +730,33 @@
       ],
       "items": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
+          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
+          "title_zh": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌",
+          "title_en": "New GitHub Apps and OAuth apps require expiring user tokens",
+          "title_original": "New GitHub Apps and OAuth apps require expiring user tokens",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z",
+          "published_at": "2026-12-04T22:59:55Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8152,
-      "importance": 0.8152,
-      "importance_score": 0.8152,
+      "score": 0.8415,
+      "importance": 0.8415,
+      "importance_score": 0.8415,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.84,
+        "recency": 0.9863,
         "story_heat": 0.0
       },
       "category": "official",
@@ -591,17 +765,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
+      "earliest_at": "2026-12-04T22:59:55Z",
+      "latest_at": "2026-12-04T22:59:55Z",
       "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-        "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
+        "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
+        "title_zh": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌",
+        "title_en": "New GitHub Apps and OAuth apps require expiring user tokens",
+        "title_original": "New GitHub Apps and OAuth apps require expiring user tokens",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -609,7 +783,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -661,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -694,30 +868,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
-      "story_id": "story_ade35ede1f9b",
-      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "story_id": "story_4c0993555f67",
+      "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+          "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+          "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
+          "title_en": "Repository code coverage view is now in public preview",
+          "title_original": "Repository code coverage view is now in public preview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z",
+          "published_at": "2026-12-04T18:06:45Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -728,33 +902,33 @@
       ],
       "items": [
         {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+          "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+          "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
+          "title_en": "Repository code coverage view is now in public preview",
+          "title_original": "Repository code coverage view is now in public preview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z",
+          "published_at": "2026-12-04T18:06:45Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8058,
-      "importance": 0.8058,
-      "importance_score": 0.8058,
+      "score": 0.8294,
+      "importance": 0.8294,
+      "importance_score": 0.8294,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7433,
+        "ai_relevance": 0.87,
+        "recency": 0.9191,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,17 +937,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T01:29:34Z",
-      "latest_at": "2026-12-04T01:29:34Z",
+      "earliest_at": "2026-12-04T18:06:45Z",
+      "latest_at": "2026-12-04T18:06:45Z",
       "primary_item": {
-        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-        "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-        "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-        "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+        "title": "代码仓库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+        "title_zh": "代码仓库代码覆盖率视图现已推出公共预览版",
+        "title_en": "Repository code coverage view is now in public preview",
+        "title_original": "Repository code coverage view is now in public preview",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -781,7 +955,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -833,15 +1007,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -866,94 +1040,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
-      }
-    },
-    {
-      "story_id": "story_ab4d0bd84b03",
-      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "07990037535a8ae42217b4bfed892149948ab422",
-          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-          "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
-          "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
-          "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T23:47:58Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "07990037535a8ae42217b4bfed892149948ab422",
-          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-          "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
-          "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
-          "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T23:47:58Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8026,
-      "importance": 0.8026,
-      "importance_score": 0.8026,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7254,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T23:47:58Z",
-      "latest_at": "2026-12-03T23:47:58Z",
-      "primary_item": {
-        "id": "07990037535a8ae42217b4bfed892149948ab422",
-        "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-        "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
-        "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
-        "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -1005,15 +1092,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1038,7 +1125,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
+      }
+    },
+    {
+      "story_id": "story_d04ff5aabf1c",
+      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
+          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T09:57:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
+          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T09:57:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8111,
+      "importance": 0.8111,
+      "importance_score": 0.8111,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.817,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T09:57:29Z",
+      "latest_at": "2026-12-04T09:57:29Z",
+      "primary_item": {
+        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
+        "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -1090,15 +1264,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1123,94 +1297,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
-      }
-    },
-    {
-      "story_id": "story_3b1f848002c0",
-      "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-          "title_zh": "拉取请求概述更新评论和评论",
-          "title_en": "Pull request Overview updates for comments and reviews",
-          "title_original": "Pull request Overview updates for comments and reviews",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:30:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-          "title_zh": "拉取请求概述更新评论和评论",
-          "title_en": "Pull request Overview updates for comments and reviews",
-          "title_original": "Pull request Overview updates for comments and reviews",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:30:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7959,
-      "importance": 0.7959,
-      "importance_score": 0.7959,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7328,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T00:30:02Z",
-      "latest_at": "2026-12-04T00:30:02Z",
-      "primary_item": {
-        "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-        "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-        "title_zh": "拉取请求概述更新评论和评论",
-        "title_en": "Pull request Overview updates for comments and reviews",
-        "title_original": "Pull request Overview updates for comments and reviews",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -1295,15 +1382,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6376,
-      "importance": 0.6376,
-      "importance_score": 0.6376,
+      "score": 0.6338,
+      "importance": 0.6338,
+      "importance_score": 0.6338,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.62,
         "ai_relevance": 0.81,
-        "recency": 0.7737,
+        "recency": 0.7526,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1329,7 +1416,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
+      }
+    },
+    {
+      "story_id": "story_ade35ede1f9b",
+      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
+          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
+          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
+          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
+          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8021,
+      "importance": 0.8021,
+      "importance_score": 0.8021,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.723,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T01:29:34Z",
+      "latest_at": "2026-12-04T01:29:34Z",
+      "primary_item": {
+        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+        "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
+        "title_en": "GitHub Copilot server-to-server authentication is now generally available",
+        "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -1381,15 +1555,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1414,42 +1588,42 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
-      "story_id": "story_576bd1339d4b",
-      "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "primary_url": "https://www.producthunt.com/products/mozilla-ai",
+      "story_id": "story_888097b3fb7c",
+      "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+      "url": "https://www.producthunt.com/products/google",
+      "primary_url": "https://www.producthunt.com/products/google",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-          "summary": "Every model and tool your agents need",
+          "id": "746f878c559caf9414209af270b81fdcd48e6d0c",
+          "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "title_zh": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度",
+          "title_en": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "title_original": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "summary": "Track your website's visibility in Google AI Search",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/google",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-07-02T13:33:06Z",
-          "updated_at": "2026-12-04T22:02:55Z",
+          "published_at": "2026-12-02T17:19:13Z",
+          "updated_at": "2026-12-04T23:46:05Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
-          "title": "Otari by Mozilla AI",
-          "title_zh": null,
-          "title_en": "Otari by Mozilla AI",
-          "title_original": "Otari by Mozilla AI",
+          "id": "0c262efc6dcfe39527f95496afc66aff6a76586b",
+          "title": "Google 搜索控制台人工智能见解 / Google Search Console AI Insights",
+          "title_zh": "Google 搜索控制台人工智能见解",
+          "title_en": "Google Search Console AI Insights",
+          "title_original": "Google Search Console AI Insights",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/google",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -1465,30 +1639,30 @@
       ],
       "items": [
         {
-          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-          "summary": "Every model and tool your agents need",
+          "id": "746f878c559caf9414209af270b81fdcd48e6d0c",
+          "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "title_zh": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度",
+          "title_en": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "title_original": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+          "summary": "Track your website's visibility in Google AI Search",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/google",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-07-02T13:33:06Z",
-          "updated_at": "2026-12-04T22:02:55Z",
+          "published_at": "2026-12-02T17:19:13Z",
+          "updated_at": "2026-12-04T23:46:05Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
-          "title": "Otari by Mozilla AI",
-          "title_zh": null,
-          "title_en": "Otari by Mozilla AI",
-          "title_original": "Otari by Mozilla AI",
+          "id": "0c262efc6dcfe39527f95496afc66aff6a76586b",
+          "title": "Google 搜索控制台人工智能见解 / Google Search Console AI Insights",
+          "title_zh": "Google 搜索控制台人工智能见解",
+          "title_en": "Google Search Console AI Insights",
+          "title_original": "Google Search Console AI Insights",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/google",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -1499,15 +1673,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5937,
+      "importance": 0.5937,
+      "importance_score": 0.5937,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9974,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1515,16 +1689,16 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-04T13:46:07.206000Z",
-      "latest_at": "2026-12-04T22:02:55Z",
+      "latest_at": "2026-12-04T23:46:05Z",
       "primary_item": {
-        "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-        "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-        "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-        "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-        "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-        "summary": "Every model and tool your agents need",
+        "id": "746f878c559caf9414209af270b81fdcd48e6d0c",
+        "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+        "title_zh": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度",
+        "title_en": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+        "title_original": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+        "summary": "Track your website's visibility in Google AI Search",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/mozilla-ai",
+        "url": "https://www.producthunt.com/products/google",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1532,7 +1706,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     },
     {
@@ -1584,15 +1758,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7404,
-      "importance": 0.7404,
-      "importance_score": 0.7404,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8489,
+        "recency": 0.8257,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1617,407 +1791,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
-      }
-    },
-    {
-      "story_id": "story_117f73b38e14",
-      "title": "Claude 仍会被旧的越狱漏洞骗过",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "spectrum.ieee.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": null,
-          "title_original": "Claude 仍会被旧的越狱漏洞骗过",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "title_original": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": "Claude still falls for old jailbreak exploits",
-          "title_original": "Claude still falls for old jailbreak exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "Claude仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "title_zh": "Claude仍然沉迷于旧的越狱漏洞",
-          "title_en": "Claude still falls for old jailbreak exploits",
-          "title_original": "Claude still falls for old jailbreak exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "spectrum.ieee.org"
-      ],
-      "items": [
-        {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": null,
-          "title_original": "Claude 仍会被旧的越狱漏洞骗过",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "title_original": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-          "title_en": "Claude still falls for old jailbreak exploits",
-          "title_original": "Claude still falls for old jailbreak exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "Claude仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "title_zh": "Claude仍然沉迷于旧的越狱漏洞",
-          "title_en": "Claude still falls for old jailbreak exploits",
-          "title_original": "Claude still falls for old jailbreak exploits",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5899,
-      "importance": 0.5899,
-      "importance_score": 0.5899,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9673,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-04T18:03:19Z",
-      "latest_at": "2026-12-04T19:43:42.357000Z",
-      "primary_item": {
-        "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-        "title": "Claude 仍会被旧的越狱漏洞骗过",
-        "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
-        "title_en": null,
-        "title_original": "Claude 仍会被旧的越狱漏洞骗过",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "source": "spectrum.ieee.org",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
-      }
-    },
-    {
-      "story_id": "story_f6e5b283eadf",
-      "title": "我辞去大科技公司的工作，投身 AI 创业",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "primary_url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "drawsolve.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d32ea7de159f84ffba2363dbe33be485ab2fc460",
-          "title": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": null,
-          "title_original": "我辞去大科技公司的工作，投身 AI 创业",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "drawsolve.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T02:53:35.946000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4c3501eff12f344c13394b0a4b94ba50052ac057",
-          "title": "我辞去大科技公司的工作，投身 AI 创业 / I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_original": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "503dcaea52e6253774c2850fcf069d285c063d28",
-          "title": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了 / I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_zh": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了",
-          "title_en": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_original": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50754860",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1e8e7f3eea02a6a8fd2441ac7d36f89bad179e50",
-          "title": "我辞去大科技公司的工作，投身 AI 创业 / I quit big tech to build with AI",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": "I quit big tech to build with AI",
-          "title_original": "I quit big tech to build with AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5736c49f22147cea7dd5e1ad1e7c6e50bcc2fabb",
-          "title": "我放弃了大型科技，转而使用人工智能进行构建 / I quit big tech to build with AI",
-          "title_zh": "我放弃了大型科技，转而使用人工智能进行构建",
-          "title_en": "I quit big tech to build with AI",
-          "title_original": "I quit big tech to build with AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50754860",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 5,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "drawsolve.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d32ea7de159f84ffba2363dbe33be485ab2fc460",
-          "title": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": null,
-          "title_original": "我辞去大科技公司的工作，投身 AI 创业",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "drawsolve.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T02:53:35.946000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4c3501eff12f344c13394b0a4b94ba50052ac057",
-          "title": "我辞去大科技公司的工作，投身 AI 创业 / I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_original": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "503dcaea52e6253774c2850fcf069d285c063d28",
-          "title": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了 / I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_zh": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了",
-          "title_en": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "title_original": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50754860",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1e8e7f3eea02a6a8fd2441ac7d36f89bad179e50",
-          "title": "我辞去大科技公司的工作，投身 AI 创业 / I quit big tech to build with AI",
-          "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-          "title_en": "I quit big tech to build with AI",
-          "title_original": "I quit big tech to build with AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5736c49f22147cea7dd5e1ad1e7c6e50bcc2fabb",
-          "title": "我放弃了大型科技，转而使用人工智能进行构建 / I quit big tech to build with AI",
-          "title_zh": "我放弃了大型科技，转而使用人工智能进行构建",
-          "title_en": "I quit big tech to build with AI",
-          "title_original": "I quit big tech to build with AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50754860",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T00:55:48Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.5773,
-      "importance": 0.5773,
-      "importance_score": 0.5773,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7585,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-04T00:55:48Z",
-      "latest_at": "2026-12-04T02:53:35.946000Z",
-      "primary_item": {
-        "id": "d32ea7de159f84ffba2363dbe33be485ab2fc460",
-        "title": "我辞去大科技公司的工作，投身 AI 创业",
-        "title_zh": "我辞去大科技公司的工作，投身 AI 创业",
-        "title_en": null,
-        "title_original": "我辞去大科技公司的工作，投身 AI 创业",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "source": "drawsolve.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-04T22:05:55.953601Z"
+        "scored_at": "2026-12-05T00:03:08.893927Z"
       }
     }
   ]
